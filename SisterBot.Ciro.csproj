@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk.Worker">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>dotnet-SisterBot.Ciro-5f7f46e0-f31b-4c53-9574-739acf8b15f7</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+      <PackageReference Include="Microsoft.Extensions.Hosting" Version="10.0.7" />
+      <PackageReference Include="Microsoft.Extensions.Hosting.WindowsServices" Version="10.0.7" />
+      <PackageReference Include="Microsoft.Graph" Version="5.105.0" />
+      <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Common\Helper\Helper.csproj" />
+    <ProjectReference Include="..\..\Common\Log.Windows\Log.Windows.csproj" />
+    <ProjectReference Include="..\DatabaseMySQL\DatabaseMySQL.csproj" />
+    <ProjectReference Include="..\SisterBot.CRUD.Repository.Sql\SisterBot.CRUD.Repository.Sql.csproj" />
+    <ProjectReference Include="..\SisterBot.CRUD.Repository\SisterBot.CRUD.Repository.csproj" />
+  </ItemGroup>
+</Project>
